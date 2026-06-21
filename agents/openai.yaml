@@ -1,0 +1,7 @@
+interface:
+  display_name: "China Sporttery Football Advisor"
+  short_description: "Sporttery football betting strategist"
+  default_prompt: "Use $china-sporttery-football-advisor to analyze today's football matches and output China Sporttery mixed-parlay, handicap, scoreline, and stake strategies."
+
+policy:
+  allow_implicit_invocation: true
