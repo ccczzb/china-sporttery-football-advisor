@@ -7,9 +7,11 @@ The workflow combines:
 - China Sporttery fixed odds and available markets
 - Overseas bookmaker odds and market movement
 - Recent team form and tactical matchup
+- Abnormal-result diagnosis: whether a weak team holding a favorite came from real strength, favorite control scoring, poor form, tactical mismatch, or variance
 - Injuries, suspensions, likely lineups, player condition, and rotation risk
 - Weather, venue, travel, rest, motivation, and off-field factors
 - Group standings, qualification incentives, potential knockout opponents, and 控分/挑对手 risk
+- Cross-group weak-vs-strong patterns, so favorites below very low odds are not blindly used as "safe" parlay anchors
 
 ## Install
 

@@ -22,6 +22,7 @@ Use this compact shape:
 倾向: 主胜 / 让胜(若主-1) / 总进球 2-4
 信心: 68/100, 可做串关主腿
 出线/控分影响: 若已出线或只需小胜，降低让胜和大比分权重
+状态/异常赛果解释: 上轮强队被逼平是控分/状态差/战术克制/偶然之一；据此决定是否防平或跳过
 理由: ...
 比分: 2-0, 3-0, 2-1; 防冷 1-1
 不买条件: ...
@@ -60,6 +61,9 @@ Use 2-4 tickets, not one all-or-nothing ticket:
 - For exact scores, cluster around tactical expectation: low block = 1-0/2-0/2-1; open match = 2-1/3-1/2-2; weak favorite motivation = 1-1/1-0/2-1.
 - When group-table incentives create 控分/挑对手 risk, downgrade handicap wins, big-score parlays, and over bets; prefer ordinary win, draw cover, under/low total goals, or skip.
 - If two teams both benefit from a draw or narrow result, avoid using either side as a main parlay anchor unless odds clearly compensate.
+- If a favorite recently failed against a weaker team for form/tactical reasons, do not use it as a conservative parlay anchor; use 胜/平 protection, handicap against the favorite, or skip.
+- If an underdog recently held a favorite for repeatable reasons, upgrade its 让球 protection and draw cover in the next match.
+- If a surprising result was likely control scoring, keep the next-match attacking upside only when the group table now rewards winning or goal difference.
 - State "临场阵容出来后复核" when star players, goalkeeper, or rotation risk matters.
 
 ## Suggested Stake Allocation

@@ -9,7 +9,7 @@ Default weights for a national-team or World Cup style fixture:
 | Factor | Weight | What To Check |
 |---|---:|---|
 | Team strength | 18 | Elo/FIFA rank trend, squad market value, xG quality, tactical baseline |
-| Recent form | 14 | Last 5-10 matches, opponent strength, goals/xG, defensive errors |
+| Recent form | 14 | Last 5-10 matches, opponent strength, goals/xG, abnormal-result explanation, defensive errors |
 | Player availability | 16 | injuries, suspensions, likely XI, goalkeeper, striker/creator form |
 | Tactical matchup | 12 | pressing resistance, set pieces, transition defense, fullback gaps |
 | Schedule and venue | 10 | rest days, travel, altitude, heat, neutral/home effect |
@@ -29,6 +29,8 @@ Default weights for a national-team or World Cup style fixture:
 Lower confidence or add protection when two or more apply:
 
 - favorite has key creator/striker/goalkeeper absent or just returned.
+- favorite recently failed to beat a weaker team and evidence points to poor attacking form, fatigue, tactical issues, or squad problems rather than deliberate control scoring.
+- underdog recently held a strong team because of repeatable defensive structure, set pieces, pressing resistance, or goalkeeper quality; do not price it as an ordinary weak team.
 - heavy favorite is already qualified, may rotate, or has low motivation.
 - favorite only needs a draw/narrow result, or a lower-scoring route better preserves bracket position and player fitness.
 - both teams can benefit from the same low-risk result, especially in simultaneous final group matches.
@@ -37,6 +39,16 @@ Lower confidence or add protection when two or more apply:
 - overseas odds drift against the favorite while public sentiment stays on it.
 - China Sporttery payout is meaningfully worse than overseas implied probability.
 - friendly match or uncertain lineup makes historical strength less predictive.
+
+## Abnormal Form Adjustment
+
+Before using a team as a parlay anchor, classify its latest abnormal result:
+
+- **Control-scoring or bracket management**: lower handicap/big-score confidence, but do not necessarily downgrade ordinary win if the next match requires a result.
+- **Poor favorite form**: downgrade ordinary win, remove from conservative ticket, and consider draw cover.
+- **Real underdog strength**: upgrade the underdog's draw/handicap protection in the next match.
+- **Variance-only result**: keep the baseline lean but avoid overreacting; require xG, shots, big chances, cards, penalties, and lineup evidence.
+- **Cross-group pattern**: if multiple weaker teams are holding favorites in the same tournament, increase draw/handicap-cover weight across similar fixtures.
 
 ## Value Check
 
